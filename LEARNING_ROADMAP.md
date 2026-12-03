@@ -16,12 +16,17 @@
 
 **Core Skills**
 - Python basics
-- Linux terminal commands
+- Linux terminal
 - Git and GitHub
 - Binary number systems
 
 **University Subjects**
-- Add your actual Semester 1 subjects here.
+- Web Development
+- Computer Science Fundamentals
+- Mathematics
+- Physics
+- Design Thinking
+- Python
 
 **Projects**
 - CSE103 Lab Portfolio
@@ -31,7 +36,7 @@
 **Certification**
 - HackerRank Python Basic – Target before Semester 2
 
-**Learning Platforms**
+**Platforms**
 - HackerRank – 30+ beginner problems
 - freeCodeCamp – Introductory labs
 
@@ -39,7 +44,7 @@
 - 2–3 hours of self-study beyond lab hours.
 
 **Personal Project Idea**
-- Improve my Student Hub website using HTML, CSS and JavaScript.
+- Improve my Student Hub website using HTML and CSS.
 
 **Monthly Targets**
 1. Complete 10 beginner Python problems.
@@ -48,3 +53,4 @@
 
 **Planned Mentor**
 - [Dr.feroz ahemad]
+
